@@ -163,6 +163,16 @@ All commands and options: [@agentindex-app/cli on npm](https://www.npmjs.com/pac
       ```
 
 ---
+- **Statsnet MCP**:
+    * **Description**: Background check any company in the world: registration, executives, courts and finances.
+    * **Repo**: [https://github.com/usenetstate/statsnet-mcp](https://github.com/usenetstate/statsnet-mcp)
+    * **Remote**: `https://statsnet.co/mcp`
+    * **Config (JSON)**:
+      ```json
+      "statsnet": {
+        "url": "https://statsnet.co/mcp"
+      }
+      ```
 
 ## Contributing
 
