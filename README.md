@@ -132,6 +132,35 @@ All commands and options: [@agentindex-app/cli on npm](https://www.npmjs.com/pac
       - **Error Handling**: Use specific exceptions (e.g., `ValueError`) instead of generic `Exception`.
       ```
 
+## UI Design Systems
+*Rules for consistent, non-AI-looking UI across frameworks*
+
+- **uistax — AI UI Design Rules (React, Flutter, React Native, Android, iOS)**:
+    * **Description**: 20 universal quality rules that stop AI coding agents from making inconsistent or generic-looking UI: 4-pt spacing grid, three-type-size limit, 44dp tap targets, loading/empty/error state spec, no-glows rule. Includes Paper (editorial light) and Midnight (dark technical) themes. Free MIT. https://uistax.com
+    * **.cursorrules Snippet**:
+      ```markdown
+      # uistax UI rules (v0.2). Follow these for every screen. The LOOK comes from the active theme file.
+      
+      ## Process
+      1. Read the active THEME (palette, type, radius, density, personality). Use only its tokens. Never invent colours.
+      2. Decide layout from the screen's job, not from habit.
+      
+      ## Universal quality rules
+      - Spacing on a 4-pt grid. One consistent screen padding.
+      - Max three type sizes per screen. One clear title, readable body, quiet caption.
+      - One primary action per screen. Secondary actions are visually quieter.
+      - Tap targets at least 44x44. Body contrast at least 4.5:1.
+      - Group related rows in one surface with separators. No boxes inside boxes.
+      - Every screen supports loading (skeleton), empty (what happens next + one action) and error (what failed + Retry) states.
+      - Copy: plain, specific, real example data. No lorem ipsum, no exclamation marks, no emoji as icons.
+      - Money screens: price + what you get, Terms of Use and Privacy Policy links ON the screen.
+      - Accessibility: visible labels, focus states, no colour-only meaning.
+      
+      ## Never
+      Glows, gradient text, rotated decorative cards, stock illustrations of people, more accent colours than the theme defines.
+      ```
+    * **Full rules + themes + CLI + MCP**: [uistax.com](https://uistax.com) | [GitHub (free MIT)](https://github.com/skmdroid/uistax-free)
+
 ## MCP Servers
 *Model Context Protocol Integrations - Copy these configs to your `claude_desktop_config.json`*
 
