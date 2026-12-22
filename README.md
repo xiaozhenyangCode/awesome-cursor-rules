@@ -162,6 +162,18 @@ All commands and options: [@agentindex-app/cli on npm](https://www.npmjs.com/pac
       }
       ```
 
+- **uistax — UI Design Rules for AI Agents**:
+    * **Description**: Gives AI coding agents design rules, components and screens so generated UI stays consistent. React and Flutter.
+    * **Website**: https://uistax.com
+    * **Free rules repo**: https://github.com/skmdroid/uistax-free
+    * **Config (JSON)**:
+      ```json
+      "uistax": {
+        "command": "npx",
+        "args": ["-y", "uistax", "mcp"]
+      }
+      ```
+
 ---
 
 ## Contributing
